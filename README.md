@@ -19,7 +19,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111317,50:2b303a,100:6e7681&height=190&section=header&text=[SEU%20NOME]&fontSize=44&fontColor=f0f6fc&fontAlignY=38&desc=[SEU%20CARGO]&descAlignY=58&descSize=18&animation=fadeIn" alt="Banner" />
 
   <!-- [TYPING ANIMATION] -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&multiline=false&width=640&height=44&lines=[SEU%20NOME];[SEU%20CARGO]" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&multiline=false&width=640&height=44&lines=[Marcelo%20Gobbis];[Segurança%20Cibernética]" alt="Typing Animation" />
 
   <br /><br />
 
@@ -67,31 +67,6 @@ Atualmente construo meu portfólio prático documentando relatórios técnicos (
   <img src="https://skillicons.dev/icons?i=[sql]&theme=dark" alt="Tecnologias" />
 
 </div>
-
----
-
-## Projetos
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <!-- [PROJETO 1] -->
-      <strong>[NOME_PROJETO_1]</strong><br />
-      <sub>[DESC_PROJETO_1]</sub><br /><br />
-      <a href="[LINK_PROJETO_1]">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=[mgobbiss]&repo=[PROJETO_1_REPO]&bg_color=111317&border_color=484f58&title_color=e6edf3&text_color=8b949e&icon_color=8b949e" alt="Projeto 1" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <!-- [PROJETO 2] -->
-      <strong>[NOME_PROJETO_2]</strong><br />
-      <sub>[DESC_PROJETO_2]</sub><br /><br />
-      <a href="[LINK_PROJETO_2]">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=[mgobbiss]&repo=[PROJETO_2_REPO]&bg_color=111317&border_color=484f58&title_color=e6edf3&text_color=8b949e&icon_color=8b949e" alt="Projeto 2" />
-      </a>
-    </td>
-  </tr>
-</table>
 
 ---
 
