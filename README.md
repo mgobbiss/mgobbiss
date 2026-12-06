@@ -15,7 +15,7 @@
 
   <!-- TYPING ANIMATION -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=FF2E93&center=true&vCenter=true&multiline=false&width=650&height=45&lines=Ol%C3%A1%2C+eu+sou+[SEU+NOME];[SUA+ESPECIALIDADE+PRINCIPAL];Construindo+solu%C3%A7%C3%B5es+com+c%C3%B3digo+limpo" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=FF2E93&center=true&vCenter=true&multiline=false&width=650&height=45&lines=Ol%C3%A1%2C+eu+sou+[Marcelo Gobbis];[Segurança Cibernética];Construindo+solu%C3%A7%C3%B5es+com+c%C3%B3digo+limpo" alt="Typing SVG" />
   </a>
 
   <br />
