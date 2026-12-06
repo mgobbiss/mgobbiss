@@ -11,7 +11,7 @@
 <div align="center">
 
   <!-- BANNER PERSONALIZADO (Capsule Render - Tema Dark + Accent Rosa/Roxo) -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f122b,100:ff2e93&height=200&section=header&text=[SEU%20NOME]&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=[SEU%20CARGO%20/%20ÁREA]&descAlignY=58&descSize=18&animation=fadeIn" alt="Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f122b,100:ff2e93&height=200&section=header&text=[Marcelo Gobbis]&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=[Especialista em Cybersecurity]&descAlignY=58&descSize=18&animation=fadeIn" alt="Banner" />
 
   <!-- TYPING ANIMATION -->
   <a href="https://git.io/typing-svg">
