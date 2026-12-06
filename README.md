@@ -55,33 +55,8 @@ Atualmente construo meu portfólio prático documentando relatórios técnicos (
 
 <div align="center">
 
-  <!-- GITHUB STATS + TOP LANGUAGES -->
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mgobbiss&show_icons=true&include_all_commits=true&count_private=true&bg_color=111317&border_color=484f58&title_color=e6edf3&text_color=8b949e&icon_color=8b949e" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mgobbiss&layout=compact&langs_count=6&bg_color=111317&border_color=484f58&title_color=e6edf3&text_color=8b949e" alt="Top Languages" />
-
-  <br /><br />
-
   <!-- STREAK -->
   <img src="https://streak-stats.demolab.com?user=mgobbiss&background=111317&border=484F58&ring=8B949E&fire=C9D1D9&currStreakLabel=E6EDF3&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=C9D1D9&dates=6E7681" alt="Streak" />
-
-  <br /><br />
-
-  <!-- GITHUB TROPHIES -->
-  <img src="https://github-profile-trophy.vercel.app/?username=mgobbiss&theme=flat&no-frame=false&no-bg=false&margin-w=8&margin-h=8&column=6" alt="GitHub Trophies" />
-
-  <br /><br />
-
-  <!-- ACTIVITY GRAPH -->
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mgobbiss&bg_color=111317&color=8b949e&line=c9d1d9&point=f0f6fc&area=true&area_color=484f58&hide_border=false&border_color=484f58" alt="Activity Graph" />
-
-  <br /><br />
-
-  <!-- SNAKE CONTRIBUTION -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mgobbiss/mgobbiss/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mgobbiss/mgobbiss/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake Contribution" src="https://raw.githubusercontent.com/mgobbiss/mgobbiss/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
 
 </div>
 
